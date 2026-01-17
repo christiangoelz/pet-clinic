@@ -1,0 +1,8 @@
+# PET Clinic - Python Dependencies
+# Add dependencies as needed for each use case
+
+# Common utilities
+# numpy
+# pandas
+
+# Use case specific libraries will be listed in each folder's requirements.txt
